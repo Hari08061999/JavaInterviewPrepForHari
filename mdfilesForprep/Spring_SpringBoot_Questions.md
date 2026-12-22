@@ -4,7 +4,7 @@
 
 Core Java questions are in Core_Java_Questions.md. Answers are not included. Grouping is keyword-based, so a few questions may sit in a neighbouring topic. Scenario-based questions are in Scenario_Based_Questions.md. Redis/caching/NoSQL, AWS and Generative AI questions are in their own files (Redis_Caching_NoSQL_Questions.md, AWS_Cloud_Questions.md, GenAI_AI_Engineering_Questions.md).
 
-## Spring Boot Basics, Auto-Configuration, Starters & Internals (90)
+## 01 Spring Boot Basics, Auto-Configuration, Starters & Internals (90)
 
 1. What is Spring Boot and why is it used? [15]
 2. How does Spring Boot auto-configuration work internally? [9]
@@ -97,7 +97,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 89. How to change the server port?
 90. Hot reload vs Restart
 
-## Spring Core: IoC, DI, Beans, Scopes, Lifecycle & Stereotype Annotations (93)
+## 02 Spring Core: IoC, DI, Beans, Scopes, Lifecycle & Stereotype Annotations (93)
 
 1. What is the Spring Bean Lifecycle? [13]
 2. What is the difference between @Component, @Service, and @Repository? [10]
@@ -193,7 +193,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 92. Was Spring used in your project?
 93. Spring Core Modules?
 
-## Spring AOP & Proxies (11)
+## 03 Spring AOP & Proxies (11)
 
 1. AOP in Spring. [2]
 2. Other fault-tolerance aspects (Retry, Timeout, Bulkhead, Fallback) [2]
@@ -207,9 +207,9 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 10. What is a JoinPoint and what data can it provide?
 11. How do you create custom annotations and intercept them using AOP?
 
-## REST APIs, Spring MVC, Validation & Exception Handling (203)
+##  REST APIs, Spring MVC, Validation & Exception Handling (203)
 
-### Exception Handling (31)
+### 04 Exception Handling (31)
 
 1. How do you implement global exception handling in Spring Boot? [10]
 2. How do you handle exceptions in Spring Boot? [7]
@@ -243,7 +243,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 30. What does @ResponseStatus do?
 31. How would you ensure that custom error messages are returned to the client while preventing internal or sensitive error details from being exposed? [2]
 
-### Validation (15)
+### 05 Validation (15)
 
 1. How would you implement date validation when a request is received from a client as a request body in a Spring Boot REST API? [2]
 2. What happens when validation fails?
@@ -261,7 +261,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 14. What does @Size do?
 15. What does @Email do?
 
-### WebFlux & Reactive (14)
+### 06 WebFlux & Reactive (14)
 
 1. What is Spring WebFlux, and how does it work? How do you use it in a Spring Boot application? [3]
 2. Reactive Programming. [2]
@@ -278,7 +278,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 13. How can blocking code inside a Spring Boot app affect the entire system?
 14. How do you avoid blocking in reactive systems, and how do reactive frameworks avoid blocking?
 
-### Spring MVC Internals (13)
+### 07 Spring MVC Internals (13)
 
 1. Difference between Filter, Interceptor, and Aspect [3]
 2. What is a MeterFilter and what production problems does it solve?
@@ -294,7 +294,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 12. How does Spring resolve controller methods?
 13. What is ViewResolver?
 
-### Controller Annotations & Request Handling (23)
+### 08 Controller Annotations & Request Handling (23)
 
 1. What is @PathVariable? [3]
 2. What is @RequestBody? [3]
@@ -320,7 +320,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 22. What does @GetMapping do?
 23. What does @PostMapping do?
 
-### REST API Design, HTTP & Serialization (107)
+### 09 REST API Design, HTTP & Serialization (107)
 
 1. What is API Gateway and why is it required? [10]
 2. What are HTTP status code categories? [4]
@@ -432,7 +432,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 
 ## Spring Data JPA, Hibernate & Transactions (135)
 
-### Locking & Concurrent Updates (6)
+### 10 Locking & Concurrent Updates (6)
 
 1. Optimistic vs. Pessimistic locking in JPA: how to choose? [3]
 2. How do you handle concurrent updates on the same database row? [2]
@@ -441,7 +441,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 5. What is @Version?
 6. Two users are trying to update the same product simultaneously. How do you handle this?
 
-### Transactions (29)
+### 11 Transactions (29)
 
 1. What is @Transactional? [4]
 2. @Transactional is present but rollback doesn't happen. Why? [3]
@@ -473,7 +473,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 28. What happens when one microservice becomes slow? What are the isolation strategies?
 29. How would you ensure atomic balance updates for transfers between accounts in the Spring Boot finance tracker?
 
-### Performance: N+1, Lazy/Eager & Fetching (20)
+### 12 Performance: N+1, Lazy/Eager & Fetching (20)
 
 1. What is the N+1 problem? [8]
 2. What is fetch type (Lazy and Eager Loading)? [5]
@@ -496,7 +496,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 19. What are entity graphs and how do they help?
 20. How do you handle pagination and sorting in Spring Data JPA?
 
-### Spring Data Repositories & Queries (12)
+### 13 Spring Data Repositories & Queries (12)
 
 1. Difference between save() and persist() [3]
 2. What is @Repository annotation in Spring Boot? [2]
@@ -511,7 +511,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 11. What does @Repository do?
 12. What is JPQL?
 
-### DataSource, Connection Pool & Migrations (10)
+### 14 DataSource, Connection Pool & Migrations (10)
 
 1. How can you configure and use multiple databases in a Spring Boot application? [4]
 2. Explain HikariCP connection pooling in Spring Boot. [3]
@@ -524,7 +524,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 9. How to call stored procedures in Spring Boot (JDBC/JPA)?
 10. Connection pool tuning?
 
-### Entities, Mapping & Relationships (26)
+### 15 Entities, Mapping & Relationships (26)
 
 1. What is @GeneratedValue? [3]
 2. What is ORM? [2]
@@ -553,7 +553,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 25. What is dirty checking?
 26. What does @Column do?
 
-### Hibernate, JPA & ORM Basics (32)
+###  16 Hibernate, JPA & ORM Basics (32)
 
 1. What is first-level cache? [6]
 2. What is Spring Data JPA? [4]
@@ -590,7 +590,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 
 ## Spring Security, JWT & OAuth (90)
 
-### JWT & Tokens (37)
+### 17 JWT & Tokens (37)
 
 1. How do you implement JWT authentication in Spring Boot? [5]
 2. OAuth2 vs JWT? [5]
@@ -630,13 +630,13 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 36. Users get logged out every 30 minutes despite JWT tokens being valid for 24 hours. What is happening?
 37. Token expiration handling?
 
-### OAuth2, SSO & Keycloak (3)
+### 18 OAuth2, SSO & Keycloak (3)
 
 1. OAuth2.
 2. OAuth2 basics?
 3. What is OAuth2, and when should you use it?
 
-### CORS, CSRF, HTTPS & Security Filter Chain (11)
+### 19 CORS, CSRF, HTTPS & Security Filter Chain (11)
 
 1. How does CSRF protection work? [2]
 2. What is CSRF (Cross-Site Request Forgery) protection in Spring Security?
@@ -650,7 +650,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 10. Configure Spring Security so that only a new custom Actuator endpoint is accessible, other endpoints are blocked, CSRF is disabled, and authentication is required for this endpoint.
 11. How do you enable SSL in Spring Boot?
 
-### Authentication, Authorization & RBAC (24)
+### 20 Authentication, Authorization & RBAC (24)
 
 1. Authentication vs Authorization [3]
 2. Explain the Authentication Layer in your project. [3]
@@ -677,7 +677,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 23. What is UserDetailsService and how do you implement it?
 24. What does @Secured do?
 
-### Spring Security Basics & Configuration (15)
+### 21 Spring Security Basics & Configuration (15)
 
 1. What is Spring Security? [10]
 2. How to configure Spring Security in Spring Boot? [3]
@@ -697,7 +697,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 
 ## Microservices with Spring Cloud (Gateway, Feign, Resilience4j, Config, Eureka) (133)
 
-### Resilience: Circuit Breaker, Retry, Timeouts & Bulkhead (42)
+### 22 Resilience: Circuit Breaker, Retry, Timeouts & Bulkhead (42)
 
 1. What is Circuit Breaker? [5]
 2. What is Circuit Breaker pattern? (Resilience4j) [4]
@@ -742,7 +742,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 41. Timeout handling strategies?
 42. What is the Circuit Breaker pattern, and how does Resilience4j prevent cascading failures?
 
-### API Gateway, Service Discovery & Load Balancing (18)
+### 23 API Gateway, Service Discovery & Load Balancing (18)
 
 1. How to use Spring Boot with Eureka for service discovery? [5]
 2. How does service discovery work (Eureka / Consul)? [2]
@@ -763,7 +763,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 17. What are the different types of API gateways used in microservices?
 18. What is the Backends for Frontends (BFF) pattern?
 
-### Distributed Transactions & Data Consistency (Saga, CQRS, Outbox) (5)
+### 24 Distributed Transactions & Data Consistency (Saga, CQRS, Outbox) (5)
 
 1. Saga Pattern vs 2PC? [3]
 2. Data consistency in microservices [3]
@@ -771,7 +771,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 4. What is the Saga pattern and where is it used?
 5. How do you ensure data consistency across services?
 
-### Config Server & Distributed Configuration (5)
+### 25 Config Server & Distributed Configuration (5)
 
 1. Configuration management (Spring Cloud Config) [4]
 2. Spring Cloud Config vs Kubernetes ConfigMaps? [3]
@@ -779,7 +779,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 4. How do you configure Spring Boot with Spring Cloud Config Server?
 5. Explain Spring profiles and how to use them properly (application-{profile}.yml, secrets, Spring Cloud Config or environment variables)
 
-### Inter-service Communication: Feign, RestTemplate, WebClient (11)
+### 26 Inter-service Communication: Feign, RestTemplate, WebClient (11)
 
 1. How do microservices communicate with each other? [5]
 2. RestTemplate vs WebClient? [2]
@@ -793,7 +793,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 10. What is RestTemplate? How do you use it?
 11. How do you call one service from another in Spring Boot? [2]
 
-### Microservices Architecture & Design (52)
+### 27 Microservices Architecture & Design (52)
 
 1. Explain Microservices Architecture. [3]
 2. What is Spring Boot's support for microservices? [2]
@@ -850,7 +850,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 
 ## Kafka, Messaging, Async & Scheduling (170)
 
-### Kafka Fundamentals & Architecture (20)
+### 28 Kafka Fundamentals & Architecture (20)
 
 1. Why Kafka instead of RabbitMQ? [3]
 2. Kafka architecture.
@@ -873,7 +873,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 19. What are common Kafka use cases?
 20. Why is Kafka highly scalable?
 
-### Kafka Topics, Partitions & Ordering (19)
+### 29 Kafka Topics, Partitions & Ordering (19)
 
 1. How do you maintain message ordering?
 2. How does Kafka ensure message ordering and exactly-once delivery?
@@ -895,7 +895,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 18. What is partition skew?
 19. How do you handle uneven partition distribution?
 
-### Kafka Producer (19)
+### 30 Kafka Producer (19)
 
 1. How does a Kafka producer work?
 2. What is a ProducerRecord?
@@ -917,7 +917,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 18. How do you enable idempotent producers?
 19. What problems does idempotency solve?
 
-### Kafka Consumer, Consumer Groups & Rebalancing (23)
+### 31 nKafka Consumer, Consumer Groups & Rebalancing (23)
 
 1. What happens if a consumer crashes?
 2. What is a rebalance storm and how do you prevent it with static group membership?
@@ -943,7 +943,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 22. What triggers a rebalance?
 23. How can rebalances be minimized?
 
-### Offsets, Delivery Guarantees & Exactly-Once (19)
+### 32 Offsets, Delivery Guarantees & Exactly-Once (19)
 
 1. Exactly-once processing - how? [2]
 2. Handling duplicate Kafka messages
@@ -965,7 +965,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 18. What is transactional.id?
 19. How do transactions help avoid duplicates?
 
-### Kafka Replication & Fault Tolerance (11)
+### 33 Kafka Replication & Fault Tolerance (11)
 
 1. What is replication in Kafka?
 2. Why is replication important?
@@ -979,7 +979,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 10. What is unclean leader election?
 11. What is broker failover?
 
-### Spring Kafka: KafkaTemplate, @KafkaListener, Retry & Dead-Letter Topics (30)
+###  34 Spring Kafka: KafkaTemplate, @KafkaListener, Retry & Dead-Letter Topics (30)
 
 1. How do you ensure in-flight Kafka messages are processed before shutdown?
 2. How do you configure a Kafka producer and consumer in Spring Boot?
@@ -1012,7 +1012,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 29. How do you handle deserialization exceptions in Spring Kafka?
 30. How do you configure concurrency in Kafka listeners?
 
-### RabbitMQ, Messaging Concepts, Idempotency & Event-Driven Design (13)
+### 35 RabbitMQ, Messaging Concepts, Idempotency & Event-Driven Design (13)
 
 1. Handling failures & retries without duplication (Idempotency) [2]
 2. What is eventual consistency and how do you manage it? [2]
@@ -1028,7 +1028,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 12. Explain CQRS and Event Sourcing - when and why.
 13. Explain Message Queues (Kafka, RabbitMQ, JMS).
 
-### Async Processing & Scheduling in Spring Boot (16)
+### 36 Async Processing & Scheduling in Spring Boot (16)
 
 1. How can you enable and use asynchronous methods in a Spring Boot application? [2]
 2. How do you schedule tasks in Spring Boot?
@@ -1047,7 +1047,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 15. Async processing in Spring Boot?
 16. How do you implement async processing in Spring Boot using SQS?
 
-## Testing (26)
+## 38 Testing (26)
 
 1. Difference between @SpringBootTest and @WebMvcTest [2]
 2. Explain integration testing with Testcontainers in Spring Boot. [2]
@@ -1076,7 +1076,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 25. What is the role of @DataJpaTest, @WebMvcTest, and @SpringBootTest?
 26. How do you measure code coverage?
 
-## Actuator, Observability, Logging & Monitoring (84)
+##  39 Actuator, Observability, Logging & Monitoring (84)
 
 1. What is Spring Boot Actuator and what does it expose by default? [6]
 2. What is Spring Boot's default logging framework? [3]
@@ -1165,7 +1165,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 
 ## Deployment, Docker, Kubernetes, GraalVM & Configuration (104)
 
-### Docker & Containers (22)
+### 40 Docker & Containers (22)
 
 1. How would you build an efficient Docker image for a Spring Boot application?
 2. What is a layered JAR and why does it matter for Docker?
@@ -1190,7 +1190,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 21. Describe the life cycle of a container in a microservice architecture.
 22. How do you ensure containers are secure and up to date?
 
-### Kubernetes (13)
+### 41 Kubernetes (13)
 
 1. How do you handle secrets in Kubernetes for a Spring Boot app?
 2. Walk through a zero-downtime deployment of a stateful Spring Boot app on Kubernetes.
@@ -1206,12 +1206,12 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 12. Describe the key components of a Kubernetes deployment for a Java microservice (include the YAML structure).
 13. How do you use Secrets, ConfigMaps and Helm?
 
-### GraalVM Native Image & Startup Time (2)
+### 42 GraalVM Native Image & Startup Time (2)
 
 1. Why is Spring Boot preferred for cloud-native apps?
 2. What are the alternatives to [term missing]? (Q126)
 
-### Profiles & Externalized Configuration (42)
+### 43 Profiles & Externalized Configuration (42)
 
 1. What is the difference between application.properties and application.yml? [4]
 2. How does Spring Boot handle external configuration? [2]
@@ -1256,7 +1256,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 41. What is the application.properties file?
 42. How do profiles work in Spring Boot (@Profile use case)?
 
-### Packaging, Deployment Strategies & Graceful Shutdown (25)
+### 44 Packaging, Deployment Strategies & Graceful Shutdown (25)
 
 1. How does Spring Boot simplify deployment compared to traditional Spring applications? [2]
 2. Zero downtime deployment - how? [2]
@@ -1284,7 +1284,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 24. What is a Jenkins pipeline?
 25. What are GitHub Actions and how are they used in a CI/CD workflow?
 
-## Migration & Version Upgrades (Spring Boot 2→3, Java 8→17/21) (30)
+## 45 Migration & Version Upgrades (Spring Boot 2→3, Java 8→17/21) (30)
 
 1. What challenges did you face while migrating from a monolith to microservices? [2]
 2. How do you load environment-specific configuration? Walk through Spring Boot 2.4+ behavior.
@@ -1319,7 +1319,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 
 ## Performance Optimization (JVM, Thread Pools, Database & API) (64)
 
-### JVM, Memory & GC Tuning (17)
+### 46 JVM, Memory & GC Tuning (17)
 
 1. What is OOMKilled in Kubernetes vs JVM OutOfMemoryError? How do you tell them apart?
 2. How do you capture a thread dump and a heap dump in production safely?
@@ -1339,7 +1339,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 16. High CPU usage - how to debug?
 17. What causes memory leaks in long-running Spring Boot services?
 
-### Thread Pools, Async & Concurrency Tuning (13)
+### 47 Thread Pools, Async & Concurrency Tuning (13)
 
 1. How do you handle concurrent updates? [2]
 2. How do you ensure that application logs are written in a proper and consistent sequence, especially in a multi-threaded or distributed environment? [2]
@@ -1355,7 +1355,7 @@ Core Java questions are in Core_Java_Questions.md. Answers are not included. Gro
 12. Thread pool tuning - how and why?
 13. How does Java thread management impact Spring Boot microservices under load?
 
-### Database & API Performance (34)
+### 48 Database & API Performance (34)
 
 1. How to optimize slow queries? [2]
 2. One slow service increases latency across the system. How do you handle it? [2]
